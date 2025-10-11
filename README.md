@@ -18,7 +18,7 @@ A Windows 11 standalone GUI application that uses your webcam to scan **barcodes
 - Windows 11, Python 3.10+
 - Packages: opencv-python, pyzbar, pytesseract, pillow
 ```bash
-pip install requests beautifulsoup4 openpyxl
+pip install opencv-python pyzbar pytesseract pillow
 ```
 - Tesseract OCR installed
 
