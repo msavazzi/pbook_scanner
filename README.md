@@ -1,6 +1,7 @@
-# Barcode + Manual OCR Scanner
+# Barcode + Manual OCR Scanner + Online scan on the fly
 
 A Windows 11 standalone GUI application that uses your webcam to scan barcodes automatically and perform manual OCR. Results are saved to files and Excel while preventing duplicates, with real-time UI feedback and non-blocking manual search controls.
+It checks online for ISBN or Title/Author to validate books on the fly. It does have a ISBN as well as Title/Author fields for manual add.
 
 ## Features (full, updated)
 
@@ -69,6 +70,7 @@ A Windows 11 standalone GUI application that uses your webcam to scan barcodes a
 
 ## Files Created / Used
 
+All files will have a timestamp to create new files each session.
 - scanned_barcodes.txt — raw barcode/manual-ISBN lines (append-only).
 - scanned_text.txt — raw OCR/manual title-author lines.
 - books_from_barcodes.xlsx — structured results derived from barcodes/ISBNs.
